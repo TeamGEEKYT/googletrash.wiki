@@ -7,7 +7,7 @@ Updates are displayed in this page. They are sorted from the latest to the oldes
 * Fixed TOS updates not being mentionned if you open up the app from the Home Page
 
 ### v26.9.26_BETA1
-* Updated TOS, based on Update v26.9.25_BETA1
+* Updated TOS, based on [Update v26.9.25_BETA1](#v26.9.25_BETA1)
 * Fixed a weird bug
 
 ### v26.9.25_BETA1
