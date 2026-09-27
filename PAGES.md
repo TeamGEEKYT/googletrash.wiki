@@ -36,10 +36,10 @@ Favicon. Icon displayed in both Google Trash and your browser.
 The READ ME file in [the Source Code page](https://teamgeekyt.github.io/googletrash/)
 [Go](https://teamgeekyt.github.io/googletrash/README.md)
 
-## assets
+## Folder: assets
 ### translationLogic.js
 Google Trash's App Script
-[Go](teamgeekyt.github.io/googletrash/assets/translationLogic.js](https://teamgeekyt.github.io/googletrash/assets/translationLogic.js)
+[Go](https://teamgeekyt.github.io/googletrash/assets/translationLogic.js)
 
 ### footer.js
 Footer Loader
