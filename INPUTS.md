@@ -1,3 +1,6 @@
+# INTRODUCTION
+All inputs explained in this wiki page.
+
 # TEXT TO TRANSLATE
 
 ## How 2 use
