@@ -3,6 +3,9 @@ Updates are displayed in this page. They are sorted from the latest to the oldes
 
 # v26.x.x
 ## v26.9.x
+### v26.9.28_BETA1
+* Fixed Error Issue
+
 ### v26.9.26_BETA2
 * Fixed TOS updates not being mentionned if you open up the app from the Home Page
 
