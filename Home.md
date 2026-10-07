@@ -6,3 +6,6 @@ It's still in creation though. Please... Wait until it is done. Please...?
 
 ***
 
+# [INPUTS](INPUTS)
+# [PAGES](PAGES)
+# [UPDATES](UPDATES)
