@@ -2,6 +2,23 @@
 Updates are displayed in this page. They are sorted from the latest to the oldest.
 
 # v26.x.x
+## v26.10.x
+### v26.10.20_BETA1
+* Added [No Dangerous Languages](INPUTS#no-dangerous-languages) Input.
+* Added Settings.
+* Added Themes, with Dark, Light and Halloween 2026 themes. Can be changed through settings.
+* Added Characters counter above [Text to translate](INPUTS#text-to-translate).
+* Added the approximative duration above **GOOGLE TRASH IT!** button.
+* Added examples of texts you can translate in [Text to translate](INPUTS#text-to-translate).
+* Added Themes, with Dark, Light and Halloween 2026 themes. Can be changed through settings.
+* Added an extra sentence in the [Home Page](PAGES#home--index)
+* Changed the page's footer to show settings instead of language switching. You can change the display language through settings.
+* Changed a little Google Trash's style.
+* Changed what happens when you click on Source Code in the Footer (opens a new tab instead of opening in the current one).
+* Fixed Accuracy System.
+* Fixed Error Message Issue.
+* Maybe more I forgot.
+
 ## v26.9.x
 ### v26.9.28_BETA1
 * Fixed Error Issue
