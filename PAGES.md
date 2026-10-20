@@ -25,6 +25,14 @@ Outdated, and replaced. See Google Trash's Documentation, to know what each inpu
 Outdated, and replaced. Originally done to display Updates, then for announcements.
 [Go](https://teamgeekyt.github.io/googletrash/updates.html)
 
+# SETTINGS
+Change Google Trash's settings. Accessible through the footer.
+[Go](https://teamgeekyt.github.io/googletrash/settings.html)
+
+# DEMO
+Unused. Get a demo of Google Trash with pre-made inputs and outputs from actual Google Trash's translations.
+[Go](https://teamgeekyt.github.io/googletrash/settings.html)
+
 # UNUSED, OR SHOULDN'T BE ACCESSIBLE THROUGH WEBSITE
 ## favicon.ico / favicon.png / favicon_beta.png
 Favicon. Icon displayed in both Google Trash and your browser.
@@ -49,6 +57,36 @@ Footer Loader
 This script's job is to translate Google Trash in other languages.
 [Go](https://teamgeekyt.github.io/googletrash/assets/localization.js)
 
+### demo.js
+Google Trash's [Demo Page](#DEMO) script.
+[Go](https://teamgeekyt.github.io/googletrash/assets/demo.js)
+
 ### style.css
-Google Trash's CSS file. Allows it to have some better visuals.
+Outdated Google Trash's CSS file. Allows it to have some better visuals.
 [Go](https://teamgeekyt.github.io/googletrash/assets/style.css)
+
+## Folder: scripts in assets
+### anti-multisession.js
+Unused. Google Trash's Anti-Multisession script.
+[Go](https://teamgeekyt.github.io/googletrash/assets/scripts/anti-multisession.js)
+
+### style.js
+Google Trash's style system logic.
+[Go](https://teamgeekyt.github.io/googletrash/assets/scripts/style.js)
+
+## Folder: styles in assets
+### default.css
+Google Trash's default theme CSS.
+[Go](https://teamgeekyt.github.io/googletrash/assets/styles/default.js)
+
+### light.css
+Google Trash's light theme CSS.
+[Go](https://teamgeekyt.github.io/googletrash/assets/styles/light.js)
+
+### dark.css
+Google Trash's dark theme CSS.
+[Go](https://teamgeekyt.github.io/googletrash/assets/styles/dark.js)
+
+### halloween2026.css
+Google Trash's special Halloween 2026 theme CSS.
+[Go](https://teamgeekyt.github.io/googletrash/assets/styles/halloween2026.js)
