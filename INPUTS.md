@@ -34,6 +34,14 @@ This setting allows you to choose the final iteration's language. English by def
 ***
 # ADVANCED SETTINGS
 
+# No Dangerous Languages
+
+## How 2 Use
+No Dangerous Languages disables "dangerous languages" from the translation process. Reduces risks to get an error while translating long texts.
+
+## Additions
+No Dangerous Languages was added in v26.10.20-BETA1, and is the first input to be added from an update.
+
 # Allow Accuracy
 
 ## How 2 use
