@@ -3,6 +3,10 @@ Updates are displayed in this page. They are sorted from the latest to the oldes
 
 # v26.x.x
 ## v26.10.x
+### v26.10.26_BETA1
+* Extra languages for [No Dangerous Languages](INPUTS#no-dangerous-languages)
+* Fixed a Google Trash's Language System bug that can occur under a specific condition
+
 ### v26.10.20_BETA1
 * Added [No Dangerous Languages](INPUTS#no-dangerous-languages) Input.
 * Added Settings.
