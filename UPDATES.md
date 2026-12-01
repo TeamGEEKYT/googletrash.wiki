@@ -2,6 +2,12 @@
 Updates are displayed in this page. They are sorted from the latest to the oldest.
 
 # v26.x.x
+## v26.12.x
+### v26.12.1_BETA1
+* Added 2026 Christmas Theme, unlockable if you translate everyday from 1st to 25th December, with 1st, 2nd and 3rd December being spared.
+* Pre-added History. History page soon! History can be disabled, enabled or only saved if you decide to.
+* Fixed [No Dangerous Languages](INPUTS#no-dangerous-languages) not being correctly enabled
+
 ## v26.10.x
 ### v26.10.26_BETA1
 * Extra languages for [No Dangerous Languages](INPUTS#no-dangerous-languages)
