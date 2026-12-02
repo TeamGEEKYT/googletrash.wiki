@@ -3,6 +3,10 @@ Updates are displayed in this page. They are sorted from the latest to the oldes
 
 # v26.x.x
 ## v26.12.x
+### v26.12.2_BETA1
+* Fixed a major issue where you get softlocked upon translating, and you couldn't translate, too.
+* Changed "Documentations" to "Wiki"
+
 ### v26.12.1_BETA1
 * Added 2026 Christmas Theme, unlockable if you translate everyday from 1st to 25th December, with 1st, 2nd and 3rd December being spared.
 * Pre-added History. History page soon! History can be disabled, enabled or only saved if you decide to.
